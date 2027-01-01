@@ -38,7 +38,7 @@ jobs:
 
           outputs: |
             dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-dark.svg?palette=github-bright
 
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
